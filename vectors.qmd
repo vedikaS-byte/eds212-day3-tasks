@@ -1,0 +1,33 @@
+---
+title: "eds212-day3tasks"
+format: html
+editor: visual
+---
+
+## Vectors
+Vectors are a critical component of data science and are essential to understand for data structures. Here, we will explore mathematically manipulating vectors. 
+
+```{r}
+a<- c(1,6)
+b <- c(2,4)
+c<- b-a
+origin <- c(0,0)
+
+### now math... 
+a<- c(1,6)
+b <- c(2,4)
+c1 <- a+b
+c2 <- b-a
+c3 <- 2*a
+c4 <- a*b
+c1
+c2
+c3
+c4
+# df <- data.frame(origin, a,b, c)
+
+# df %>% pivot_wider(names_from = origin, values_from = a:c)
+
+```
+
+
